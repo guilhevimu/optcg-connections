@@ -1,2 +1,8 @@
-# optcg-connections
-OPTCG Connections and Communications: newsletter semanal de One Piece Card Game
+# OPTCG Connections and Communications
+
+Newsletter semanal de One Piece Card Game, em português e inglês. Projeto de fãs, sem ligação com a Bandai.
+
+- Site: https://guilhevimu.github.io/optcg-connections/
+- Edições anteriores: https://guilhevimu.github.io/optcg-connections/edicoes/
+
+Os dados de cada edição e as classificações usadas nos gráficos estão em `dados/`.
