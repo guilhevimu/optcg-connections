@@ -1,0 +1,583 @@
+{
+ "numero": "2",
+ "data": "2026-12-28",
+ "periodo": "Dec 27 to Dec 28, 2026",
+ "formato": "OP-18",
+ "titulo": "Mr.0 Crocola returns to dominate the tables with full force",
+ "resumo": "Rocks.D.Xebec led the tables this week with 39 sign-ups while the OP-18 chart shows average conversion per leader, two newly revealed cards, current prices, and available videos to watch.",
+ "chamada": "Buggy leads in top 8s, and Mr.0 Crocodile grew the most.",
+ "introducao": [
+  "Rocks.D.Xebec dominated the online cup tables this week, climbing from 33 to 39 entries and turning their win rate from 48.7% to 55.6%. Week 5 recorded 245 entries against the previous round's 251, showing that each point of variation reflects few players overall. Still, we can identify who gained ground and who lost it, and that is where this edition begins.",
+  "Among leaders with five or more entries, Mr.0 Crocodile rose from 18 to 33 entries and from 61.3% to 45.8% win rate, while Franky dropped from 27 to 17 entries and from 51.5% to 47.9% win rate, with the charts showing every week since the collection arrived at the cups side by side, keeping each leader in the same spot.",
+  "Next comes the average conversion rate, where we divide the number of players who reached the cutoff by the total registrations with that leader and calculate the average across the 18 tournaments in the format: at top 8 the overall average is 10%, Buggy occupies more slots with 22% but converts only 12.5%, while Purple Enel leads the chart with an average of 21% and the section explains how much of that can still be luck.",
+  "You will see who won against whom at the tables with the number of matches next to it, and the list of cards that appeared most frequently among Rocks.D.Xebec decks; it is a good starting point for anyone building a deck or just wanting to know what to expect from the other side.",
+  "Two new cards also released: Issho and Gecko Moria, each with number, date, and official source. At the end are prices abroad, videos from the channels we follow, and upcoming dates. If you only have time to read one part, open the table of contents: every line tells the news."
+ ],
+ "destaques": [
+  "**Rocks.D.Xebec** went from 33 to 39 entries and from 48.7% to 55.6% wins.",
+  "**Conversion:** Buggy has 22 top 8 spots and converts 12.5% on average.",
+  "**EB06:** 2 cards revealed, the latest being Gecko Moria.",
+  "**Calendar:** ST-37 and ST-38 events in stores, until Jan 10."
+ ],
+ "mare": {
+  "resumo": "Mr.0 Crocodile went from 7.2% to 13.5% of entries, and Franky from 10.8% to 6.9%.",
+  "leitura": [
+   "Rocks.D.Xebec rose from third place with 33 cards in the deck to second with 39, increasing its win rate from 48.7% to 55.6%, while Mr.0 Crocodile dropped from 18 to 33 registrations and lost table strength, going from 61.3% to 45.8% wins; Buggy grew from 26 to 32 cards in the deck and improved its performance from 51.6% to 57.1%, while Franky decreased from 27 to 17 registrations with a drop in wins from 51.5% to 47.9%.",
+   "RP Luffy closed the week as the top win rate among players with five or more games, reaching 64.9% with 11 decks in rotation, but there are few of them and two or three players in good form can change that number."
+  ],
+  "legenda": "Each frame is a week, and each buoy is a leader, always in the same place. Height is the win rate, and size shows how much it was played. The waterline marks 50%: in coral, above it, are the leaders that won more than they lost. A dashed outline means fewer than 20 games, and a faded name means the leader did not show up. Week 0 is the first with OP-18 in the cups, and the count restarts with the next set."
+ },
+ "conversao": {
+  "resumo": "Buggy has the most top 8 spots, 22. The highest average conversion is Purple Enel's, at 21%, against 10% for the field.",
+  "texto": [
+   "Conversion is worked out tournament by tournament. If a cup has 500 entrants, 100 of them on the same leader, and three of those finish in the top 32, that leader's rate in the cup is 3%. We repeat that for each of the 18 tournaments, with the real number of entrants, and take the average of the tournaments where the leader was played. The field average is 10% for the top 8, 20% for the top 16 and 39.9% for the top 32. These cups have no playoff bracket, and the cuts are the final standings.",
+   "Buggy secured 22 spots in the top 8 with an average conversion of 12.5%, holding 4 titles, while Rocks.D.Xebec took 21 of those spots, converting 10.6% on average and lifting 3 trophies. Saint Gunko also claimed 18 top spots, delivering an average conversion of 11.1% and adding another 3 titles to its resume. The colored band surrounding each dot represents a 95% interval, so Buggy's variation between 8.2% and 18.7% includes the overall field average, showing that the result could have been just chance.",
+   "Purple Enel leads the top 8 average at 21%, based on 18 tournaments and 74 registrations, where each event counts equally and cups with only one or two players using the leader pull this average significantly, which varies between 4.7% and 37.3%.",
+   "Below average, with the whole band away from it, there are **Spandam** in the top 16 (6.3%, against 20%), **Spandam** in the top 32 (25.9%, against 39.9%) and **Sabo** in the top 32 (20.4%, against 39.9%). On the high side, nobody pulls clear of it. We compared 19 leaders across three cuts, and in 57 checks a few will stray from the average on luck alone. The same person may also have played several cups, which makes the real uncertainty a bit larger."
+  ],
+  "presencial": [
+   "Out of the 14 published top 8 editions totaling Regionals, Treasure Cups, and Japan events, Buggy dominates with 28 cards in the 112 slots, closely followed by Franky with 27 and Rocks.D.Xebec with 13, with no new event entering the count this week.",
+   "In 3 events Bandai published how many people brought the eight most played leaders, and there we can work out conversion. The one furthest above average, among leaders counted in at least a third of them, is Franky: 4.5% into the top 8, against 1.6% for the field in the same events. That is 4 of 107 players. At the other end, Saint Gunko sits at 0%, against 1.6%."
+  ],
+  "especiais": [
+   "Here are the results from the Bandai Fest and Flagship Battle EX championships: 15 events distributed 120 top 8 spots, with Rocks.D.Xebec leading in 22 placements, Buggy in 21, and Franky in 13, with no new event entering the week."
+  ],
+  "simulador": [
+   "In the simulator ranked queue, the December 18th read shows 30.316 leader matches, where the best win rate belongs to Rocks.D.Xebec at 54.7%, while the worst among those listed is Saint Gunko at 47%, and the most used remains Rocks.D.Xebec.",
+   "The biggest change since the previous reading was Red Law's, from 49.6% to 52.6%. These are single games between players of every level, so do not mix these numbers with the cups'."
+  ]
+ },
+ "secoes": [
+  {
+   "id": "meta",
+   "titulo": "Who beats whom",
+   "curto": "Matchups",
+   "resumo": "Rocks.D.Xebec does best against Spandam and worst against RP Luffy.",
+   "blocos": [
+    {
+     "tipo": "p",
+     "x": "In the OP-18 cup results list, focusing only on duels where both sides used distinct leaders, the Rocks.D.Xebec deck beat Spandam in 27 matches and suffered 12 losses, while against RP Luffy the same archrival accumulated 28 wins and 48 losses."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Best and worst matchup for each leader",
+     "col": [
+      "Leader",
+      "Best",
+      "Worst"
+     ],
+     "linhas": [
+      [
+       "Rocks.D.Xebec",
+       "Spandam (27-12)",
+       "RP Luffy (28-48)"
+      ],
+      [
+       "Mr.0 Crocodile",
+       "Purple Enel (10-3)",
+       "Rocks.D.Xebec (15-29)"
+      ],
+      [
+       "Buggy",
+       "Spandam (31-3)",
+       "Luffy & Ace (6-26)"
+      ],
+      [
+       "Franky",
+       "Buggy (34-15)",
+       "Luffy & Ace (3-9)"
+      ],
+      [
+       "Luffy & Ace",
+       "Buggy (26-6)",
+       "RP Luffy (6-10)"
+      ],
+      [
+       "Nico Robin",
+       "Spandam (18-6)",
+       "Red Law (3-12)"
+      ],
+      [
+       "RP Luffy",
+       "Nico Robin (21-8)",
+       "Red Law (2-13)"
+      ],
+      [
+       "Saint Gunko",
+       "Spandam (19-6)",
+       "Rosinante (3-9)"
+      ]
+     ]
+    },
+    {
+     "tipo": "aviso",
+     "x": "In brackets, wins and losses since week 0. Only pairs with 12 games or more are listed. These are best-of-one games on the simulator."
+    }
+   ],
+   "fontes": [
+    {
+     "u": "https://play.limitlesstcg.com",
+     "r": "Limitless"
+    }
+   ]
+  },
+  {
+   "id": "torneios",
+   "titulo": "Tournaments of the week",
+   "curto": "Tournaments",
+   "resumo": "There was no new online cup this week. No new in-person event showed up in our source.",
+   "blocos": [
+    {
+     "tipo": "p",
+     "x": "Our source published no new ChinoizeCup this week, so the charts repeat the last picture."
+    }
+   ],
+   "fontes": [
+    {
+     "u": "https://play.limitlesstcg.com",
+     "r": "Limitless"
+    }
+   ]
+  },
+  {
+   "id": "cartas-novas",
+   "titulo": "2 new cards, one by one",
+   "curto": "New cards",
+   "resumo": "Out this week: Issho and Gecko Moria.",
+   "blocos": [
+    {
+     "tipo": "novas",
+     "titulo": "Revealed this week",
+     "itens": [
+      {
+       "n": "EB06-031",
+       "nome": "Issho",
+       "d": "Dec 27",
+       "tipo": "Purple character, cost 7, 8000",
+       "x": "The Issho card gives +3 cost to all your Navy-type characters when you have less than or equal to the number of DON!! cards in your field compared to your opponent's, and by using the DON!! −1 action you prevent up to two rested opponent characters with 9 or less cost from activating in the next Refresh phase."
+      },
+      {
+       "n": "EB06-043",
+       "nome": "Gecko Moria",
+       "d": "Dec 28",
+       "tipo": "Black character, cost 9, 8000",
+       "x": "The full text is on the card page, linked in the sources."
+      }
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "u": "https://exburst.dev/opcg/spoilers",
+     "r": "ExBurst"
+    },
+    {
+     "u": "https://exburst.dev/opcg/cards/EB06-031",
+     "r": "EB06-031"
+    },
+    {
+     "u": "https://exburst.dev/opcg/cards/EB06-043",
+     "r": "EB06-043"
+    }
+   ]
+  },
+  {
+   "id": "mercado",
+   "titulo": "Prices abroad",
+   "curto": "Market",
+   "resumo": "Booster box prices on TCGplayer. The weekly comparison starts in the next issue.",
+   "blocos": [
+    {
+     "tipo": "p",
+     "x": "These are TCGplayer market prices, in US dollars, for cards from $5 up. They do not include shipping or tax, and they are not buying advice."
+    },
+    {
+     "tipo": "tabela",
+     "titulo": "Sealed boxes",
+     "col": [
+      "Product",
+      "Price"
+     ],
+     "linhas": [
+      [
+       "The Dominance of God",
+       "$166.03"
+      ],
+      [
+       "Extra Booster: One Piece Heroines Edition Vol.2 -",
+       "$188.73"
+      ],
+      [
+       "The World's Strongest Warriors",
+       "$212.40"
+      ],
+      [
+       "The Time of Battle",
+       "$180.78"
+      ],
+      [
+       "Carrying On His Will",
+       "$402.10"
+      ]
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "u": "https://tcgcsv.com",
+     "r": "TCGCSV (TCGplayer)"
+    }
+   ]
+  },
+  {
+   "id": "canais",
+   "titulo": "What the channels said",
+   "curto": "On the channels",
+   "resumo": "20 new videos from 9 channels.",
+   "blocos": [
+    {
+     "tipo": "cartas",
+     "titulo": "Most watched this week",
+     "itens": [
+      {
+       "t": "Mr. Pow: NEW PURPLE SENGOKU SUPPORT REVEALED! *NOT LEADER LOCKED 🔥 | One Piece TCG",
+       "x": "Published on Dec 27."
+      },
+      {
+       "t": "Car D. Kaizoku: OP18 Week 5 Meta Analysis (Sim & Tournament Data)",
+       "x": "Published on Dec 27."
+      },
+      {
+       "t": "Mr. Pow: P SENGOKU BECAME META OVERNIGHT!🔥 | EB06 One Piece TCG",
+       "x": "Published on Dec 27."
+      },
+      {
+       "t": "Diamond OPTCG: How's the New Luffy in Red Law?",
+       "x": "Published on Dec 27."
+      },
+      {
+       "t": "AbsoluteDuelist!: Issho! || #EB06 Card #Reveal || #onepiece #onepiecetcg #optcg",
+       "x": "Published on Dec 27."
+      },
+      {
+       "t": "Bangouro: Is Crocodile Overhyped? My Response to OPTCG Grinder | OP18",
+       "x": "Published on Dec 27."
+      }
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "v": "SIRcZvUKAAY",
+     "t": 0,
+     "r": "Mr. Pow"
+    },
+    {
+     "v": "GL0MNJ_ZEpI",
+     "t": 0,
+     "r": "Car D. Kaizoku"
+    },
+    {
+     "v": "QivZVEtjl38",
+     "t": 0,
+     "r": "Mr. Pow"
+    },
+    {
+     "v": "aEv8VeYXRDQ",
+     "t": 0,
+     "r": "Diamond OPTCG"
+    },
+    {
+     "v": "lrrK-u407Qs",
+     "t": 0,
+     "r": "AbsoluteDuelist!"
+    },
+    {
+     "v": "vUIJOfZUxiw",
+     "t": 0,
+     "r": "Bangouro"
+    }
+   ]
+  },
+  {
+   "id": "agenda",
+   "titulo": "The next dates",
+   "curto": "Calendar",
+   "resumo": "Next up is ST-37 and ST-38 events in stores, until Jan 10.",
+   "blocos": [
+    {
+     "tipo": "agenda",
+     "itens": [
+      {
+       "d": "until Jan 10",
+       "t": "ST-37 and ST-38 events in stores",
+       "x": "Participation varies by store."
+      },
+      {
+       "d": "Jan 1 to Feb 28",
+       "t": "Pirates Party 2027, Vol. 1",
+       "x": "This is where the new Mr.Prince and the Mihawk leader come from."
+      },
+      {
+       "d": "Jan 1 to Mar 31",
+       "t": "Store Tournament 2027, Vol. 1",
+       "x": "Alternate arts of Heavenly Warriors, Namule, Inazuma and Nico Robin."
+      },
+      {
+       "d": "Jan 8 to 10",
+       "t": "North America final, in Orlando",
+       "x": "Last Chance Qualifier on Jan 8, invite-only final on Jan 9 and 10. There are 8 Worlds spots."
+      },
+      {
+       "d": "Jan 15 to 17",
+       "t": "Europe final, in London",
+       "x": "Last Chance Qualifier on Jan 15, and 6 spots."
+      },
+      {
+       "d": "Jan 22 to 24",
+       "t": "Oceania final, in Melbourne",
+       "x": "At Marvel Stadium, with 2 spots."
+      },
+      {
+       "d": "Jan 29",
+       "t": "EB-06 release",
+       "x": "Store events through Feb 4."
+      },
+      {
+       "d": "Jan 30 and 31",
+       "t": "Latin America final, in Puebla",
+       "x": "At Centro Expositor, with 2 Worlds spots and no invite required."
+      },
+      {
+       "d": "Mar 5",
+       "t": "OP-19, Come In, World",
+       "x": "Egghead theme, with the pre-release on Feb 26."
+      },
+      {
+       "d": "Apr 23",
+       "t": "PEB-01, The Drawing of Your Dreams",
+       "x": "Wossy Plays mentions 75 new cards and 13 reprints, all foil. Six starter decks would come out the same day, ST-39 to ST-44, one per color, with reprinted leaders from OP-13 to OP-17. That part comes from distributors, with no announcement from Bandai."
+      },
+      {
+       "d": "June",
+       "t": "OP-20",
+       "x": "Wossy Plays gives June 4, and one store lists only the month. No official confirmation."
+      }
+     ]
+    }
+   ],
+   "fontes": [
+    {
+     "u": "https://en.onepiece-cardgame.com/events/",
+     "r": "One Piece Card Game"
+    },
+    {
+     "u": "https://tcgcsv.com/tcgplayer/68/groups",
+     "r": "TCGCSV"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "v": "SIRcZvUKAAY",
+   "t": "NEW PURPLE SENGOKU SUPPORT REVEALED! *NOT LEADER LOCKED 🔥 | One Piece TCG",
+   "c": "Mr. Pow",
+   "d": "Dec 27",
+   "m": "1:03",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "GL0MNJ_ZEpI",
+   "t": "OP18 Week 5 Meta Analysis (Sim & Tournament Data)",
+   "c": "Car D. Kaizoku",
+   "d": "Dec 27",
+   "m": "",
+   "g": "Meta",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "QivZVEtjl38",
+   "t": "P SENGOKU BECAME META OVERNIGHT!🔥 | EB06 One Piece TCG",
+   "c": "Mr. Pow",
+   "d": "Dec 27",
+   "m": "",
+   "g": "Meta",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "aEv8VeYXRDQ",
+   "t": "How's the New Luffy in Red Law?",
+   "c": "Diamond OPTCG",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "lrrK-u407Qs",
+   "t": "Issho! || #EB06 Card #Reveal || #onepiece #onepiecetcg #optcg",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "vUIJOfZUxiw",
+   "t": "Is Crocodile Overhyped? My Response to OPTCG Grinder | OP18",
+   "c": "Bangouro",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "LceBDdZCSgQ",
+   "t": "OP-18 Prices are Falling Fast! Great Time to Pick Up Singles Now!? (One Piece TCG News)",
+   "c": "Wossy Plays",
+   "d": "Dec 27",
+   "m": "",
+   "g": "Market",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "uTQA_RuPHrM",
+   "t": "Why Is The New EB06 Lucy So Good? || #optcg #Combos || #onepiece #onepiecetcg #guide",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 27",
+   "m": "",
+   "g": "Guide",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "EwyBIO_sUPU",
+   "t": "I Played EB06 Lucy The Whole Time!",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "4ORuHqbEKzs",
+   "t": "I Took Everything! || Stream Clip! || #onepiece #oplay #onepiecetcg #tcg #sabo",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 28",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "VUsg3FyFlHs",
+   "t": "🔴 !dojo || Merry Christmas! Practice for Nats! || Description",
+   "c": "TheLuffyTCG",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "_tuBZNJioQ4",
+   "t": "I Won a Tournament With Gunko. Then I Tested Crocodile. | OP18",
+   "c": "Bangouro",
+   "d": "Dec 27",
+   "m": "",
+   "g": "Match",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "jyqHqp5GPH0",
+   "t": "#OP18 Box Opening! || 21 of 24! || #onepiece #optcg #onepiecetcg",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "Q_U21MlrjLc",
+   "t": "Will We Get A God Deck? || What's In The Pack? || #onepiece #onepiecetcg #optcg #st38 #goddeck",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 28",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "mO3qNigqORM",
+   "t": "Crocodile vs Rocks – What Did My Bot See? | OP18 Finals Analysis",
+   "c": "Bangouro",
+   "d": "Dec 28",
+   "m": "",
+   "g": "Match",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "gC2QmJJByM8",
+   "t": "Gecko Moria! || #EB06 Card #Reveal || #onepiece #onepiecetcg #optcg",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 28",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "sX26EX_4NsA",
+   "t": "Gotta Watch The Clock!!! || Stream Clip! || #onepiece #oplay #onepiecetcg #tcg #sabo",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 28",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "aSST6jUrP_M",
+   "t": "HOW TO PLAY FRANKY IN OP18 w/@dogxwisdom",
+   "c": "TestingHillTCG",
+   "d": "Dec 28",
+   "m": "",
+   "g": "Guide",
+   "l": "To watch",
+   "i": "en"
+  },
+  {
+   "v": "mstvGReuNa8",
+   "t": "Aula 10 - Buscadores e Consistência - One Piece TCG Nível Intermediário | One Piece TCG",
+   "c": "Achei um pedaço",
+   "d": "Dec 27",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "pt"
+  },
+  {
+   "v": "atGRm24S3nw",
+   "t": "#OP18 Box Opening! || 22 of 24! || #onepiece #optcg #onepiecetcg",
+   "c": "AbsoluteDuelist!",
+   "d": "Dec 28",
+   "m": "",
+   "g": "News",
+   "l": "To watch",
+   "i": "en"
+  }
+ ]
+}
