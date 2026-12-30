@@ -1,0 +1,325 @@
+{
+ "semanas": [
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "mov": [
+  {
+   "k": "amber-sapphire|Detectives",
+   "pt": "Detetives",
+   "cores": [
+    "amber",
+    "sapphire"
+   ],
+   "a": 12.6,
+   "b": 13.3,
+   "va": 51.7,
+   "vb": 52.4,
+   "n": 15726
+  },
+  {
+   "k": "amber-amethyst|Midrange",
+   "pt": "Demona e Lionheart",
+   "cores": [
+    "amber",
+    "amethyst"
+   ],
+   "a": 6.2,
+   "b": 12.2,
+   "va": 51.5,
+   "vb": 50.6,
+   "n": 14519
+  },
+  {
+   "k": "amethyst-steel|Midrange",
+   "pt": "Demona e Shere Khan",
+   "cores": [
+    "amethyst",
+    "steel"
+   ],
+   "a": 11.5,
+   "b": 10.0,
+   "va": 50.8,
+   "vb": 51.1,
+   "n": 11894
+  },
+  {
+   "k": "amber-emerald|Circle of Life",
+   "pt": "Ciclo da Vida",
+   "cores": [
+    "amber",
+    "emerald"
+   ],
+   "a": 9.0,
+   "b": 8.9,
+   "va": 51.1,
+   "vb": 51.5,
+   "n": 10548
+  },
+  {
+   "k": "emerald-steel|Midrange",
+   "pt": "Evasivos",
+   "cores": [
+    "emerald",
+    "steel"
+   ],
+   "a": 7.9,
+   "b": 8.4,
+   "va": 51.5,
+   "vb": 52.4,
+   "n": 9933
+  },
+  {
+   "k": "amber-emerald|Princess Aggro",
+   "pt": "Princesas agressivas",
+   "cores": [
+    "amber",
+    "emerald"
+   ],
+   "a": 7.0,
+   "b": 7.1,
+   "va": 51.9,
+   "vb": 50.8,
+   "n": 8445
+  },
+  {
+   "k": "emerald-ruby|Action Retro",
+   "pt": "Ações com Olaf",
+   "cores": [
+    "emerald",
+    "ruby"
+   ],
+   "a": 7.1,
+   "b": 6.3,
+   "va": 50.1,
+   "vb": 50.1,
+   "n": 7509
+  },
+  {
+   "k": "amethyst-emerald|Retro Device",
+   "pt": "Retrô",
+   "cores": [
+    "amethyst",
+    "emerald"
+   ],
+   "a": 5.4,
+   "b": 5.6,
+   "va": 51.7,
+   "vb": 49.8,
+   "n": 6647
+  },
+  {
+   "k": "amber-steel|Rockstar Aggro",
+   "pt": "Lilo & Stitch agressivo",
+   "cores": [
+    "amber",
+    "steel"
+   ],
+   "a": 5.5,
+   "b": 4.1,
+   "va": 51.0,
+   "vb": 50.9,
+   "n": 4913
+  },
+  {
+   "k": "amethyst-ruby|Midrange",
+   "pt": "Demona e Mulan",
+   "cores": [
+    "amethyst",
+    "ruby"
+   ],
+   "a": 5.7,
+   "b": 4.1,
+   "va": 49.9,
+   "vb": 49.2,
+   "n": 4874
+  },
+  {
+   "k": "amber-emerald|Aggro Songs",
+   "pt": "Canções agressivas",
+   "cores": [
+    "amber",
+    "emerald"
+   ],
+   "a": 4.7,
+   "b": 3.2,
+   "va": 49.1,
+   "vb": 50.1,
+   "n": 3824
+  },
+  {
+   "k": "sapphire-steel|Big Ramp",
+   "pt": "Rampa de Cinderela",
+   "cores": [
+    "sapphire",
+    "steel"
+   ],
+   "a": 2.8,
+   "b": 3.0,
+   "va": 48.7,
+   "vb": 46.8,
+   "n": 3598
+  },
+  {
+   "k": "emerald-sapphire|Mouse House",
+   "pt": "Mickey e Minnie",
+   "cores": [
+    "emerald",
+    "sapphire"
+   ],
+   "a": 2.1,
+   "b": 2.3,
+   "va": 50.4,
+   "vb": 50.0,
+   "n": 2729
+  },
+  {
+   "k": "amber-amethyst|Remember Merida",
+   "pt": "Merida",
+   "cores": [
+    "amber",
+    "amethyst"
+   ],
+   "a": 2.7,
+   "b": 2.1,
+   "va": 50.9,
+   "vb": 49.0,
+   "n": 2454
+  },
+  {
+   "k": "amber-sapphire|Control",
+   "pt": "Controle",
+   "cores": [
+    "amber",
+    "sapphire"
+   ],
+   "a": 1.9,
+   "b": 2.0,
+   "va": 45.7,
+   "vb": 48.9,
+   "n": 2346
+  }
+ ],
+ "contra": [
+  {
+   "k": "emerald-ruby|Action Retro",
+   "pt": "Ações com Olaf",
+   "cores": [
+    "emerald",
+    "ruby"
+   ],
+   "v": 60.3,
+   "n": 2954
+  },
+  {
+   "k": "amber-sapphire|Detectives",
+   "pt": "Detetives",
+   "cores": [
+    "amber",
+    "sapphire"
+   ],
+   "v": 55.5,
+   "n": 6420
+  },
+  {
+   "k": "amber-sapphire|Control",
+   "pt": "Controle",
+   "cores": [
+    "amber",
+    "sapphire"
+   ],
+   "v": 52.1,
+   "n": 1032
+  },
+  {
+   "k": "amethyst-ruby|Midrange",
+   "pt": "Demona e Mulan",
+   "cores": [
+    "amethyst",
+    "ruby"
+   ],
+   "v": 50.9,
+   "n": 2291
+  },
+  {
+   "k": "amber-emerald|Princess Aggro",
+   "pt": "Princesas agressivas",
+   "cores": [
+    "amber",
+    "emerald"
+   ],
+   "v": 50.7,
+   "n": 3074
+  },
+  {
+   "k": "sapphire-steel|Big Ramp",
+   "pt": "Rampa de Cinderela",
+   "cores": [
+    "sapphire",
+    "steel"
+   ],
+   "v": 49.9,
+   "n": 1264
+  },
+  {
+   "k": "amber-emerald|Circle of Life",
+   "pt": "Ciclo da Vida",
+   "cores": [
+    "amber",
+    "emerald"
+   ],
+   "v": 49.1,
+   "n": 4461
+  },
+  {
+   "k": "amethyst-steel|Midrange",
+   "pt": "Demona e Shere Khan",
+   "cores": [
+    "amethyst",
+    "steel"
+   ],
+   "v": 46.8,
+   "n": 5037
+  },
+  {
+   "k": "amethyst-emerald|Retro Device",
+   "pt": "Retrô",
+   "cores": [
+    "amethyst",
+    "emerald"
+   ],
+   "v": 46.7,
+   "n": 2766
+  },
+  {
+   "k": "amber-steel|Rockstar Aggro",
+   "pt": "Lilo & Stitch agressivo",
+   "cores": [
+    "amber",
+    "steel"
+   ],
+   "v": 45.2,
+   "n": 2392
+  },
+  {
+   "k": "emerald-steel|Midrange",
+   "pt": "Evasivos",
+   "cores": [
+    "emerald",
+    "steel"
+   ],
+   "v": 42.6,
+   "n": 4316
+  },
+  {
+   "k": "amber-emerald|Aggro Songs",
+   "pt": "Canções agressivas",
+   "cores": [
+    "amber",
+    "emerald"
+   ],
+   "v": 38.4,
+   "n": 2098
+  }
+ ]
+}

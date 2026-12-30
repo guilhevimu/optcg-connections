@@ -1,0 +1,85 @@
+{
+"numero": 1, "data": "2026-12-30",
+"pt": {
+ "periodo": "18 a 30 de dezembro de 2026",
+ "titulo": "O deck campeão de Tampa dobrou em uma semana",
+ "linha": "Depois do título, Demona e Lionheart saiu de 6% para 12% dos decks no simulador. E o melhor remédio contra ele é a lista mais barata do formato.",
+ "secoes": [
+  {"id": "semana", "t": "O que mudou", "b": [
+   ["p", "Jared Shorter venceu o Lorcana Challenge de Tampa, nos Estados Unidos, entre 18 e 20 de dezembro, com Âmbar e Ametista. Foram mais de 1.500 jogadores. Duas semanas antes, ninguém tinha levado essa dupla de tintas ao Mundial."],
+   ["p", "O simulador reagiu na hora. Na semana do Natal, o deck passou de 6,2% para 12,2% dos decks identificados e virou o segundo mais jogado, atrás só dos Detetives. A taxa de vitória foi para o outro lado: caiu de 51,5% para 50,6%. Parte é gente que pegou o deck agora, parte é adversário que já sabe responder. Os números não separam as duas coisas."],
+   ["g", "mov"],
+   ["p", "O espaço saiu de vários lugares. Demona e Mulan caiu de 5,7% para 4,1%, Demona e Shere Khan, de 11,5% para 10%, e os agressivos de Âmbar também encolheram: Canções foi de 4,7% para 3,2%, e Lilo & Stitch, de 5,5% para 4,1%."]],
+   "f": [["Recap oficial de Tampa", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Duels.ink", "https://duels.ink/stats"]]},
+  {"id": "resposta", "t": "Quem ganha dele", "b": [
+   ["p", "O próprio campeão disse que o ponto fraco é Esmeralda e Rubi. O simulador concorda: Ações com Olaf vence 60% dessas partidas, e a lista sai por uns US$ 67, a mais barata entre os decks que acompanhamos. Os Detetives também ganham, com 55,5%."],
+   ["g", "contra"],
+   ["p", "O outro lado da conta: Ações com Olaf perde feio para os Detetives, que seguem como o deck mais jogado. Vale a pena quando a sua loja está cheia de Demona, não em qualquer lugar. O laboratório faz essa conta com os adversários que você informar."],
+   ["l", "Abrir o laboratório de decks", "laboratorio/index.html"]],
+   "f": [["Recap oficial de Tampa", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Duels.ink", "https://duels.ink/stats"]]},
+  {"id": "torneios", "t": "Três torneios grandes, três campeões diferentes", "b": [
+   ["p", "Londres, em novembro, ficou com os Detetives de Kurt Spiess. O Mundial, no começo de dezembro, com as canções de controle do austríaco Jacob Frank, em Âmbar e Esmeralda. Agora Tampa, com Demona. Não há um deck dono do formato."],
+   ["t", ["Tampa", "Jogador", "Deck"], [["1º", "Jared Shorter", "Âmbar e Ametista, Demona e Lionheart"], ["2º", "Justin Nguyen", "Âmbar e Esmeralda, agressivo"], ["3º", "Scott Page", "Âmbar e Safira, Detetives"], ["4º", "Matthew Peddle", "Âmbar e Esmeralda, Ciclo da Vida"], ["5º", "Doug Rice", "Âmbar e Safira, Detetives"], ["6º", "Andrew Norder", "Âmbar e Esmeralda, Ciclo da Vida"], ["7º", "Donald Ye", "Esmeralda e Aço"], ["8º", "Ralph Fujarra Abou Hala", "Âmbar e Ametista"]]],
+   ["p", "No Brasil, a final do Circuito Liga Lorcana reuniu 111 pessoas na LigaFest, em São Paulo, no dia 13. Danilo Ribeiro ganhou com Evasivos, de Esmeralda e Aço, sem perder nenhuma partida. Pedro Moura de Farias foi vice justamente com Ações com Olaf."]],
+   "f": [["Recap oficial de Tampa", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Recap oficial do Mundial", "https://disneylorcana.com/en/news/2026/12/recap-2026-disney-lorcana-tcg-world-championship/"], ["Final do Circuito Liga Lorcana, InkDecks", "https://inkdecks.com/lorcana-tournaments/2-final-circuito-liga-lorcana-tournament-decks-364618"]]},
+  {"id": "guia", "t": "Guia: como jogar de Detetives", "b": [
+   ["p", "É por onde a gente começaria: a lista é barata, o plano é claro e o deck aparece no alto dos torneios. O segredo é simples de dizer: baixe dois personagens por turno. Várias cartas só funcionam se outro personagem já entrou naquele turno."],
+   ["o", ["**Na mão inicial,** segure Judy Hopps - Day Camp Instructor, Higgins e Judy Hopps - Uncovering Clues. Devolva Judy Hopps - Lead Detective e Fangmeyer: elas são para depois.", "**Nos primeiros turnos,** um personagem de custo 1 junto com a Day Camp Instructor adianta a sua tinta. É a melhor abertura do deck.", "**No meio do jogo,** jogue primeiro o outro personagem e só depois a Judy Hopps - Always Vigilant, que bane alguém com 5 ou mais de força.", "**Para alcançar alvos pequenos,** use Support: faça a missão antes, some a força no alvo e aí bane.", "**No fim,** Lead Detective protege a equipe. Partida longa é boa para você."]],
+   ["p", "Cuidado com dois adversários: Princesas agressivas, contra quem os Detetives vencem só 31%, e Evasivos, 46%. E em melhor de três o deck rende menos: 50,8% na semana do Natal, contra 52,4% em partida única."]],
+   "f": [["Guia do After Midnight Tavern, com dados de outubro", "https://aftermidnighttavern.com/guides/meta/hyperia-city-detectives/"], ["Duels.ink", "https://duels.ink/stats"]]},
+  {"id": "cartas", "t": "Cinco cartas baratas que entram em vários decks", "b": [
+   ["t", ["Carta", "Tinta", "Decks", "Preço"], [["Merlin's Shop and Smithy - Magical Market", "Ametista", "4", "US$ 0,14"], ["Rafiki - Mystical Fighter", "Ametista", "4", "US$ 0,30"], ["Tod - Clever Fox", "Esmeralda", "4", "US$ 0,23"], ["Strike a Good Match", "Esmeralda", "5", "US$ 0,08"], ["Gaston - Superior Archer", "Âmbar", "3", "US$ 0,38"]]],
+   ["p", "Preço da versão mais barata nos Estados Unidos, em 1º de dezembro. No Brasil muda bastante: compare no Liga Lorcana antes de fechar."],
+   ["p", "Para quem coleciona: a soma das cartas de Hyperia City que valem mais de um dólar caiu 5,4% em 30 dias. A versão rara de Max Goof - Karaoke Star foi a carta que mais recuou na semana, 7%, para US$ 174. A versão comum, que é a que você precisa para jogar, custa perto de US$ 6."]],
+   "f": [["Lorcana Data Hub", "https://github.com/bertcafecito/disney-lorcana-datahub"], ["NerdSnack, 29/12", "https://nerdsnack.com/lorcana-card-prices/"]]},
+  {"id": "colecao", "t": "Vem aí: Into the Inkdark", "b": [
+   ["p", "A 15ª coleção é a dos vilões, com Hades à frente. O pré-lançamento começa em 5 de fevereiro, e a venda em todo lugar, no dia 12. Ela estreia os Collector Boosters, com 12 cartas metalizadas, e uma raridade nova, a Illustrious: seis cartas, com 23 cópias numeradas de cada."],
+   ["p", "Para jogar, ainda não muda nada: até o dia 22 só seis cartas tinham aparecido. Se você vai montar um deck agora, tem mais de um mês de uso antes de o formato mexer. E no Core segue uma única carta banida, My Adventure Book, fora desde 3 de novembro."]],
+   "f": [["Metamorph Center, lista de cartas", "https://metamorphcenter.com/en/blogs/news/lorcana-into-the-inkdark-lista-cartas"], ["Fantasy Land News", "https://www.fantasylandnews.com/2026/12/28/disney-lorcana-into-the-inkdark-release-date-collector-boosters/"], ["Aviso oficial do banimento", "https://disneylorcana.com/en/news/2026/11/update-to-core-constructed-format-and-format-coconut/"]]},
+  {"id": "agenda", "t": "Agenda", "b": [
+   ["t", ["Quando", "O quê", "Onde"], [["2 a 24/01", "Set Championship de Hyperia City, nos fins de semana", "Lojas oficiais"], ["3 e 17/01", "Set Championship", "Good Gamë, Rio de Janeiro"], ["24/01", "Set Championship, 13h", "Itabuleiros, São Paulo"], ["05/02", "Pré-lançamento de Into the Inkdark", "Lojas oficiais"], ["12/02", "Lançamento de Into the Inkdark", "Todo lugar"], ["19 a 21/02", "Lorcana Challenge", "Milwaukee, Estados Unidos"]]],
+   ["p", "Não encontramos data publicada para o Nordeste. Se a sua loja vai fazer, mande para nós que entra na próxima edição. Confirme horário e vaga com a loja antes de ir."]],
+   "f": [["Lorcana Player, calendário", "https://lorcanaplayer.com/lorcana-release-event-calendar/"], ["Lorcana Wiki, temporada", "https://lorcana.fandom.com/wiki/Disney_Lorcana_2026-2027_Competitive_Season"], ["Oazis, Rio", "https://oazis.app/en/event/sunday-night-hyperia-city-set-championship-rio-de-janeiro"], ["Oazis, São Paulo", "https://oazis.app/en/event/sabadou-lorcana-sao-paulo-2027-01-16"]]}
+ ]},
+"en": {
+ "periodo": "December 18 to 30, 2026",
+ "titulo": "Tampa's winning deck doubled in a week",
+ "linha": "After the title, Amber/Amethyst Midrange went from 6% to 12% of simulator decks. The best answer to it is also the cheapest list in the format.",
+ "secoes": [
+  {"id": "semana", "t": "What changed", "b": [
+   ["p", "Jared Shorter won the Lorcana Challenge in Tampa, December 18 to 20, on Amber/Amethyst. More than 1,500 people played. Two weeks earlier, nobody had brought that ink pair to Worlds."],
+   ["p", "The simulator moved right away. In Christmas week the deck jumped from 6.2% to 12.2% of identified decks and became the second most played, behind only Detectives. Its win rate went the other way, from 51.5% to 50.6%. Some of that is new pilots, some is opponents who now know what to do. The numbers can't tell them apart."],
+   ["g", "mov"],
+   ["p", "The space came from all over. Amethyst/Ruby fell from 5.7% to 4.1% and Amethyst/Steel from 11.5% to 10%. The Amber aggro decks shrank too: Aggro Songs from 4.7% to 3.2%, Lilo & Stitch aggro from 5.5% to 4.1%."]],
+   "f": [["Official Tampa recap", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Duels.ink", "https://duels.ink/stats"]]},
+  {"id": "resposta", "t": "What beats it", "b": [
+   ["p", "The champion himself named Emerald/Ruby as the weak spot. The simulator agrees: Emerald/Ruby Actions wins 60% of those games, and the list costs around $67, the cheapest of the decks we track. Detectives is ahead too, at 55.5%."],
+   ["g", "contra"],
+   ["p", "The catch: Actions gets crushed by Detectives, still the most played deck. Bring it when your store is full of Demona, not everywhere. The lab runs that math with the opponents you expect."],
+   ["l", "Open the deck lab (in Portuguese)", "laboratorio/index.html"]],
+   "f": [["Official Tampa recap", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Duels.ink", "https://duels.ink/stats"]]},
+  {"id": "torneios", "t": "Three big events, three different winners", "b": [
+   ["p", "London, in November, went to Kurt Spiess on Detectives. Worlds, in early December, to Austria's Jacob Frank on Amber/Emerald Songs Control. Now Tampa, to Demona. Nobody owns this format."],
+   ["t", ["Tampa", "Player", "Deck"], [["1st", "Jared Shorter", "Amber/Amethyst Midrange"], ["2nd", "Justin Nguyen", "Amber/Emerald Aggro"], ["3rd", "Scott Page", "Amber/Sapphire Detectives"], ["4th", "Matthew Peddle", "Amber/Emerald Songs Control"], ["5th", "Doug Rice", "Amber/Sapphire Detectives"], ["6th", "Andrew Norder", "Amber/Emerald Songs Control"], ["7th", "Donald Ye", "Emerald/Steel Midrange"], ["8th", "Ralph Fujarra Abou Hala", "Amber/Amethyst Midrange"]]],
+   ["p", "In Brazil, the Circuito Liga Lorcana final drew 111 players at LigaFest in São Paulo on the 13th. Danilo Ribeiro won it undefeated on Emerald/Steel. Pedro Moura de Farias finished second on Emerald/Ruby Actions."]],
+   "f": [["Official Tampa recap", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Official Worlds recap", "https://disneylorcana.com/en/news/2026/12/recap-2026-disney-lorcana-tcg-world-championship/"], ["Circuito Liga Lorcana final, InkDecks", "https://inkdecks.com/lorcana-tournaments/2-final-circuito-liga-lorcana-tournament-decks-364618"]]},
+  {"id": "guia", "t": "Guide: playing Detectives", "b": [
+   ["p", "This is where we'd start: the list is cheap, the plan is clear and the deck keeps showing up at the top of events. The whole trick is two characters a turn. Several cards do nothing unless another character already came down that turn."],
+   ["o", ["**Opening hand:** keep Judy Hopps - Day Camp Instructor, Higgins and Judy Hopps - Uncovering Clues. Send back Lead Detective and Fangmeyer; you want them later.", "**Early turns:** a one-drop plus Day Camp Instructor puts you ahead on ink. That's the best start the deck has.", "**Midgame:** play the other character first, then Judy Hopps - Always Vigilant to banish something with 5 or more strength.", "**Small targets:** quest with Support first, put the strength on the target, then banish it.", "**Late:** Lead Detective protects the team. Long games are good for you."]],
+   ["p", "Two matchups to fear: Princess Aggro, where Detectives wins only 31%, and Emerald/Steel, 46%. The deck also does worse in best of three: 50.8% in Christmas week, against 52.4% in single games."]],
+   "f": [["After Midnight Tavern guide, October data", "https://aftermidnighttavern.com/guides/meta/hyperia-city-detectives/"], ["Duels.ink", "https://duels.ink/stats"]]},
+  {"id": "cartas", "t": "Five cheap cards that fit several decks", "b": [
+   ["t", ["Card", "Ink", "Decks", "Price"], [["Merlin's Shop and Smithy - Magical Market", "Amethyst", "4", "$0.14"], ["Rafiki - Mystical Fighter", "Amethyst", "4", "$0.30"], ["Tod - Clever Fox", "Emerald", "4", "$0.23"], ["Strike a Good Match", "Emerald", "5", "$0.08"], ["Gaston - Superior Archer", "Amber", "3", "$0.38"]]],
+   ["p", "Cheapest US printing on December 1."],
+   ["p", "For collectors: the Hyperia City cards worth over a dollar lost 5.4% of their combined value in 30 days. The rare version of Max Goof - Karaoke Star was the week's biggest drop, 7%, to $174. The regular one, all you need to play, is around $6."]],
+   "f": [["Lorcana Data Hub", "https://github.com/bertcafecito/disney-lorcana-datahub"], ["NerdSnack, Dec 29", "https://nerdsnack.com/lorcana-card-prices/"]]},
+  {"id": "colecao", "t": "Coming up: Into the Inkdark", "b": [
+   ["p", "Set 15 belongs to the villains, with Hades in front. Prereleases start February 5 and it goes on sale everywhere on the 12th. It brings the first Collector Boosters, with 12 foils each, and a new rarity, Illustrious: six cards, 23 numbered copies of each."],
+   ["p", "Nothing changes for play yet: only six cards had been shown by the 22nd. Build a deck now and you get more than a month with it before the format shifts. Core still has a single banned card, My Adventure Book, out since November 3."]],
+   "f": [["Metamorph Center card list", "https://metamorphcenter.com/en/blogs/news/lorcana-into-the-inkdark-lista-cartas"], ["Fantasy Land News", "https://www.fantasylandnews.com/2026/12/28/disney-lorcana-into-the-inkdark-release-date-collector-boosters/"], ["Official ban notice", "https://disneylorcana.com/en/news/2026/11/update-to-core-constructed-format-and-format-coconut/"]]},
+  {"id": "agenda", "t": "Calendar", "b": [
+   ["t", ["When", "What", "Where"], [["Jan 2–24", "Hyperia City Set Championships, weekends", "Official stores"], ["Jan 3 and 17", "Set Championship", "Good Gamë, Rio de Janeiro"], ["Jan 24", "Set Championship, 1 pm", "Itabuleiros, São Paulo"], ["Feb 5", "Into the Inkdark prerelease", "Official stores"], ["Feb 12", "Into the Inkdark release", "Everywhere"], ["Feb 19–21", "Lorcana Challenge", "Milwaukee, USA"]]],
+   ["p", "We found no published date for northeastern Brazil. If your store is running one, send it over and it goes in the next issue. Check time and seats with the store first."]],
+   "f": [["Lorcana Player calendar", "https://lorcanaplayer.com/lorcana-release-event-calendar/"], ["Lorcana Wiki season page", "https://lorcana.fandom.com/wiki/Disney_Lorcana_2026-2027_Competitive_Season"], ["Oazis, Rio", "https://oazis.app/en/event/sunday-night-hyperia-city-set-championship-rio-de-janeiro"], ["Oazis, São Paulo", "https://oazis.app/en/event/sabadou-lorcana-sao-paulo-2027-01-16"]]}
+ ]}
+}

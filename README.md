@@ -4,6 +4,7 @@ Newsletter semanal de One Piece Card Game, em português e inglês. Projeto de f
 
 - Site: https://guilhevimu.github.io/optcg-connections/
 - O mar do meta, visão interativa que lê sempre a última edição: https://guilhevimu.github.io/optcg-connections/mar/
+- Lorcana Connections, a newsletter irmã sobre Disney Lorcana: https://guilhevimu.github.io/optcg-connections/lorcana/
 - Edições anteriores: https://guilhevimu.github.io/optcg-connections/edicoes/
 
 Os dados de cada edição e as classificações usadas nos gráficos estão em `dados/`.
