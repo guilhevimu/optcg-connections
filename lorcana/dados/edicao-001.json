@@ -7,7 +7,7 @@
  "secoes": [
   {"id": "semana", "t": "O que mudou", "b": [
    ["p", "Jared Shorter venceu o Lorcana Challenge de Tampa, nos Estados Unidos, entre 18 e 20 de dezembro, com Âmbar e Ametista. Foram mais de 1.500 jogadores. Duas semanas antes, ninguém tinha levado essa dupla de tintas ao Mundial."],
-   ["p", "O simulador reagiu na hora. Na semana do Natal, o deck passou de 6,2% para 12,2% dos decks identificados e virou o segundo mais jogado, atrás só dos Detetives. A taxa de vitória foi para o outro lado: caiu de 51,5% para 50,6%. Parte é gente que pegou o deck agora, parte é adversário que já sabe responder. Os números não separam as duas coisas."],
+   ["p", "O simulador reagiu na hora. Na semana do Natal, o deck passou de 6,2% para 12,2% dos decks identificados e virou o segundo mais jogado, atrás só dos Detetives. A taxa de vitória foi para o outro lado: caiu de 51,5% para 50,6%. Pode ser gente que pegou o deck agora, pode ser adversário que já aprendeu a responder. Os números não dizem qual."],
    ["g", "mov"],
    ["p", "O espaço saiu de vários lugares. Demona e Mulan caiu de 5,7% para 4,1%, Demona e Shere Khan, de 11,5% para 10%, e os agressivos de Âmbar também encolheram: Canções foi de 4,7% para 3,2%, e Lilo & Stitch, de 5,5% para 4,1%."]],
    "f": [["Recap oficial de Tampa", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Duels.ink", "https://duels.ink/stats"]]},
@@ -48,7 +48,7 @@
  "secoes": [
   {"id": "semana", "t": "What changed", "b": [
    ["p", "Jared Shorter won the Lorcana Challenge in Tampa, December 18 to 20, on Amber/Amethyst. More than 1,500 people played. Two weeks earlier, nobody had brought that ink pair to Worlds."],
-   ["p", "The simulator moved right away. In Christmas week the deck jumped from 6.2% to 12.2% of identified decks and became the second most played, behind only Detectives. Its win rate went the other way, from 51.5% to 50.6%. Some of that is new pilots, some is opponents who now know what to do. The numbers can't tell them apart."],
+   ["p", "The simulator moved right away. In Christmas week the deck jumped from 6.2% to 12.2% of identified decks and became the second most played, behind only Detectives. Its win rate went the other way, from 51.5% to 50.6%. It could be new pilots, or opponents who have learned to answer it. The numbers don't say which."],
    ["g", "mov"],
    ["p", "The space came from all over. Amethyst/Ruby fell from 5.7% to 4.1% and Amethyst/Steel from 11.5% to 10%. The Amber aggro decks shrank too: Aggro Songs from 4.7% to 3.2%, Lilo & Stitch aggro from 5.5% to 4.1%."]],
    "f": [["Official Tampa recap", "https://disneylorcana.com/en/news/2026/12/holder-tampa-challenge-recap/"], ["Duels.ink", "https://duels.ink/stats"]]},
