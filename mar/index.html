@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O mar do meta</title>
+<meta name="description" content="A disputa semanal do One Piece Card Game em um mar vivo: cada boia é um líder, e a altura é a taxa de vitórias.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{--ceu:#1cc4bd;--mar:#045a62;--fundo:#032f35;--ink:#04292e;--coral:#ff6a4d}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--fundo);color:#fff;font:400 16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul,table{margin:0;padding:0}h1{font:400 clamp(26px,4.4vw,54px)/1.08 "Dela Gothic One",Figtree,sans-serif;text-wrap:balance}
+button{font:800 15px Figtree,system-ui,sans-serif;min-height:44px;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.cena{position:relative;height:100svh;min-height:620px;max-height:1000px;overflow:hidden;background:var(--ceu);color:var(--ink)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:pointer;touch-action:pan-y}
+.topo{position:relative;pointer-events:none;padding:16px max(3vw,16px) 0;display:grid;gap:10px}.topo>*{pointer-events:auto}
+.barra{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-weight:800}.barra a{min-height:44px;display:flex;align-items:center}.barra a:first-child{margin-right:auto}
+.lg{border:2px solid var(--ink);border-radius:99px;background:none;padding:0 16px}
+.topo p{max-width:44ch;font-size:17px}
+.pe{position:absolute;left:0;right:0;bottom:0;padding:0 max(3vw,16px) 18px;color:#fff;display:grid;grid-template-columns:auto 1fr;gap:10px 16px;align-items:center}
+#play{background:var(--coral);border:0;border-radius:99px;padding:0 22px;color:var(--ink);min-width:7.5em}
+.sem{display:flex;gap:6px;overflow-x:auto}.sem button{flex:1 0 auto;background:none;border:0;border-top:4px solid #ffffff4d;padding:6px 8px 0;text-align:left;font-weight:600;font-size:14px;line-height:1.25}.sem [aria-pressed=true]{border-color:var(--coral);font-weight:800}
+.ficha{background:var(--fundo);padding:clamp(32px,5vw,64px) max(3vw,16px)}.ficha .in{max-width:1180px;margin:auto}.ficha h2{font:400 clamp(26px,4vw,46px)/1.1 "Dela Gothic One",Figtree,sans-serif}
+.q{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin-top:24px}.q b{display:block;font:400 clamp(26px,3.8vw,46px)/1.1 "Dela Gothic One",Figtree,sans-serif}.q span{color:#a9d6d6;font-size:15px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px;margin-top:36px}.duo h3{margin:0 0 6px;font-size:18px}.duo svg{display:block;width:100%}.duo text{fill:#cfeaea;font:600 14px Figtree,sans-serif}
+.lin{display:grid;gap:12px;margin-top:12px}.lin div{display:grid;grid-template-columns:4em 1fr 4em;gap:12px;align-items:center}.iv{position:relative;height:20px;background:#ffffff14;border-radius:99px}.iv i{position:absolute;top:0;bottom:0;background:#ff6a4d80;border-radius:99px}.iv u{position:absolute;top:-3px;width:26px;height:26px;border-radius:50%;background:var(--coral);margin-left:-13px}.iv s{position:absolute;top:-5px;bottom:-5px;width:2px;background:#fff}
+.n{color:#a9d6d6;font-size:14px;margin-top:14px;max-width:80ch}.esc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.esc button{background:none;border:2px solid #ffffff59;border-radius:99px;padding:0 14px}.esc [aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:var(--ink)}
+@media(max-width:760px){.q{grid-template-columns:1fr 1fr}.duo{grid-template-columns:minmax(0,1fr)}.pe{grid-template-columns:minmax(0,1fr)}#play{justify-self:start}}
+</style>
+</head>
+<body>
+<section class="cena"><canvas id="mar" role="img"></canvas>
+<div class="topo"><div class="barra"><a href="../">OPTCG Connections and Communications</a><a href="../" id="ler"></a><button class="lg" id="lg"></button></div><h1 id="h1"></h1><p id="sub"></p></div>
+<div class="pe"><button id="play"></button><div class="sem" id="sem"></div></div></section>
+<section class="ficha" id="ficha" aria-live="polite"><div class="in"><h2 id="fn"></h2><div class="esc" id="esc"></div><div class="q" id="fq"></div><div class="duo"><div><h3 id="t1"></h3><div id="g1"></div></div><div><h3 id="t2"></h3><div class="lin" id="g2"></div><p class="n" id="t3"></p></div></div><p class="n" id="fonte"></p></div></section>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T={pt:{h:n=>`O mar do meta, ${n}`,sub:'Cada boia é um líder. Acima da água, ele ganhou mais do que perdeu. Quanto maior, mais jogado. Toque em uma.',ler:'Ler a edição',play:'Navegar',pausa:'Pausar',sem:'Semana',ins:'inscrições',vit:'de vitórias no formato',uso:'das inscrições',tit:'títulos',jog:'partidas',t1:'Taxa de vitórias, semana a semana',t2:'De cada 100 inscrições, quantas chegam ao corte',t3:'Média por torneio. A linha branca é a média de todos os líderes. A faixa mostra quanto pode ser sorte.',f:(a,b,c)=>`Fonte: classificações públicas da ChinoizeCup no Limitless, ${a} torneios e ${b} inscrições. Edição ${c}. Projeto de fãs, sem ligação com a Bandai.`,erro:'A edição mais nova não carregou. Recarregue a página ou abra a newsletter.',top:'Top'},
+en:{h:n=>`The meta sea, ${n}`,sub:'Each buoy is a leader. Above the water, it won more than it lost. The bigger, the more played. Tap one.',ler:'Read the issue',play:'Set sail',pausa:'Pause',sem:'Week',ins:'entries',vit:'win rate this format',uso:'of all entries',tit:'titles',jog:'games',t1:'Win rate, week by week',t2:'Out of 100 entries, how many make the cut',t3:'Average per tournament. The white line is the average of all leaders. The band shows how much may be luck.',f:(a,b,c)=>`Source: public ChinoizeCup standings on Limitless, ${a} tournaments and ${b} entries. Issue ${c}. Fan project, not affiliated with Bandai.`,erro:'The latest issue did not load. Reload the page or open the newsletter.',top:'Top'}};
+let lg=(navigator.language||'pt').startsWith('pt')?'pt':'en';try{lg=localStorage.getItem('mar-lg')||lg}catch{}
+const n1=(x,d=1)=>x==null?'-':x.toLocaleString(lg==='pt'?'pt-BR':'en-US',{maximumFractionDigits:d});
+let F,ed,B,NS,pos=0,alvo=0,toca=false,sel=0,W,H,dpr,espera=0;
+const cv=$('mar'),g=cv.getContext('2d');
+const nivel=()=>H*(W<760?.56:.54),yv=v=>{const[a,b]=F.faixa,m=Math.max(b-50,50-a),amp=Math.min(H*.25,nivel()-(W<760?250:215));return nivel()-(v-50)/m*amp};
+function mede(){const r=cv.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr}
+const onda=(x,z,f,a)=>Math.sin(x*.012*f+z*.0011)*a+Math.sin(x*.027*f-z*.0007)*a*.45;
+const est=(l,p)=>{const k=Math.min(NS-1,Math.floor(p)),z=p-k,a=l.s[F.semanas[k].n],b=l.s[F.semanas[Math.min(NS-1,k+1)].n];if(a&&b)return{v:a.v+(b.v-a.v)*z,u:a.u+(b.u-a.u)*z,o:1};if(a)return{v:a.v,u:a.u,o:1-z};if(b)return{v:b.v,u:b.u,o:z};return null};
+let lugar=[];
+function pinta(z){
+ g.setTransform(dpr,0,0,dpr,0,0);const y0=nivel();const c=g.createLinearGradient(0,0,0,y0);c.addColorStop(0,'#1cc4bd');c.addColorStop(1,'#a8ebe4');g.fillStyle=c;g.fillRect(0,0,W,H);
+ g.fillStyle='#fff6';g.beginPath();g.arc(W*.86,y0-H*.06,H*.12,0,7);g.fill();
+ const mar=(dy,f,a,cor)=>{g.fillStyle=cor;g.beginPath();g.moveTo(0,H);for(let x=0;x<=W+12;x+=12)g.lineTo(x,y0+dy+onda(x,z*f,f,a));g.lineTo(W,H);g.fill()};
+ mar(-9,.8,9,'#0b8f94');mar(0,1,7,'#045a62');
+ const n=B.length,mx=W<760?26:70,dx=(W-mx*2)/n;lugar=[];
+ B.forEach((l,i)=>{const e=est(l,pos);const x=mx+(i+.5)*dx;const base=H-(W<760?168:104);
+  if(e&&e.o>.02){const bal=calmo?0:Math.sin(z*.0016+i*1.7)*4,y=yv(e.v)+bal,r=(W<760?7:13)+Math.sqrt(e.u)*(W<760?3.1:6.4),cima=e.v>=50;g.globalAlpha=e.o;
+   if(!cima){g.strokeStyle='#ffffff40';g.lineWidth=2;g.beginPath();g.moveTo(x,y0+onda(x,z,1,7));g.lineTo(x,y);g.stroke()}
+   g.fillStyle=cima?'#ff6a4d':'#e9fbf8';g.beginPath();g.arc(x,y,r,0,7);g.fill();g.fillStyle=cima?'#ffffff40':'#045a6222';g.beginPath();g.arc(x-r*.3,y-r*.34,r*.34,0,7);g.fill();
+   if(i===sel){g.strokeStyle=cima?'#04292e':'#ff6a4d';g.lineWidth=4;g.beginPath();g.arc(x,y,r+5,0,7);g.stroke()}
+   g.fillStyle='#04292e';g.font=`800 ${Math.max(12,Math.min(24,r*.72))}px Figtree,sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(Math.round(e.v),x,y+1);g.globalAlpha=1;lugar.push([x,y,r+12,i])}
+  g.fillStyle=i===sel?'#ffb3a3':e&&e.o>.5?'#fff':'#ffffff66';g.font=`${i===sel?800:600} ${W<760?12:15}px Figtree,sans-serif`;g.textBaseline='alphabetic';if(W<760){g.save();g.translate(x+4,base);g.rotate(-Math.PI/3);g.textAlign='right';g.fillText(l.curto,0,0);g.restore()}else{g.textAlign='center';g.fillText(l.curto,x,base+(i%2?18:0))}});
+ g.fillStyle='#04292e';g.textAlign='right';g.font='800 14px Figtree,sans-serif';g.fillText('50%',W-8,y0-16)}
+let ant=0;function anda(z){requestAnimationFrame(anda);const d=Math.min(50,z-ant);ant=z;if(!F)return;const antes=Math.round(pos);
+ if(toca&&Math.abs(alvo-pos)<.002){espera+=d;if(espera>1500){espera=0;if(alvo>=NS-1)para();else alvo++}}
+ if(calmo)pos=alvo;else pos+=(alvo-pos)*Math.min(1,d*.0045);if(Math.abs(alvo-pos)<.001)pos=alvo;pinta(calmo?0:z);if(Math.round(pos)!==antes)marca()}
+const para=()=>{toca=false;$('play').textContent=T[lg].play};
+$('play').onclick=()=>{if(toca)return para();toca=true;espera=0;if(alvo>=NS-1)alvo=0;$('play').textContent=T[lg].pausa};
+const marca=()=>[...$('sem').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===Math.round(pos)));
+const dm=s=>s.slice(8,10)+'/'+s.slice(5,7);
+function ficha(){
+ const X=T[lg],l=B[sel];$('fn').textContent=l.nome;[...$('esc').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===sel));
+ $('fq').innerHTML=[[n1(l.v)+'%',X.vit],[n1(l.u)+'%',X.uso],[l.tit,X.tit],[n1(l.w+l.d,0),X.jog]].map(a=>`<div><b>${a[0]}</b><span>${a[1]}</span></div>`).join('');
+ const w=Math.max(280,$('g1').clientWidth),h=230,[a,b]=F.faixa,X1=i=>40+i*(w-60)/(NS-1),Y1=v=>14+(b-v)/(b-a)*(h-50);let o=`<line x1="30" x2="${w}" y1="${Y1(50)}" y2="${Y1(50)}" stroke="#fff" stroke-width="2"/><text x="0" y="${Y1(50)-8}">50%</text>`,d='',m=true;
+ F.semanas.forEach((s,i)=>{const p=l.s[s.n];o+=`<text x="${X1(i)}" y="${h-6}" text-anchor="middle">${dm(s.de)}</text>`;if(!p){m=true;return}d+=(m?'M':'L')+X1(i)+' '+Y1(p.v);m=false});
+ o+=`<path d="${d}" fill="none" stroke="#ff6a4d" stroke-width="4" stroke-linejoin="round"/>`+F.semanas.map((s,i)=>{const p=l.s[s.n];return p?`<circle cx="${X1(i)}" cy="${Y1(p.v)}" r="6" fill="${p.v>=50?'#ff6a4d':'#e9fbf8'}"/><text x="${X1(i)}" y="${Y1(p.v)-13}" text-anchor="middle" style="fill:#fff;font-weight:800">${n1(p.v,0)}</text>`:''}).join('');
+ $('g1').innerHTML=`<svg viewBox="0 0 ${w} ${h}" height="${h}" role="img" aria-label="${E(X.t1)}, ${E(l.nome)}">${o}</svg>`;
+ $('g2').innerHTML=F.cortes.map(c=>{const r=c.l.find(q=>q.id===l.id),mx=Math.max(c.media*1.6,...c.l.filter(q=>B.some(z=>z.id===q.id)).map(q=>q.hi));return r?`<div><b>${X.top} ${c.k}</b><span class="iv" role="img" aria-label="${n1(r.c)}%"><i style="left:${r.lo/mx*100}%;width:${(r.hi-r.lo)/mx*100}%"></i><s style="left:${c.media/mx*100}%"></s><u style="left:${r.c/mx*100}%"></u></span><b>${n1(r.c)}%</b></div>`:''}).join('')}
+function textos(){const X=T[lg];document.documentElement.lang=lg==='pt'?'pt-BR':'en';$('lg').textContent=lg==='pt'?'English':'Português';$('ler').textContent=X.ler;$('sub').textContent=X.sub;$('h1').textContent=X.h(F.nome);$('play').textContent=toca?X.pausa:X.play;$('t1').textContent=X.t1;$('t2').textContent=X.t2;$('t3').textContent=X.t3;$('fonte').textContent=X.f(F.torneios,n1(F.q,0),ed);cv.setAttribute('aria-label',X.sub);
+ $('sem').innerHTML=F.semanas.map((s,i)=>`<button data-i="${i}">${X.sem} ${s.n}<br>${dm(s.de)}, ${s.q} ${X.ins}</button>`).join('');$('esc').innerHTML=B.map((l,i)=>`<button data-i="${i}">${E(l.curto)}</button>`).join('');marca();ficha()}
+$('sem').onclick=e=>{const b=e.target.closest('button');if(b){para();alvo=+b.dataset.i}};$('esc').onclick=e=>{const b=e.target.closest('button');if(b){sel=+b.dataset.i;ficha()}};
+$('lg').onclick=()=>{lg=lg==='pt'?'en':'pt';try{localStorage.setItem('mar-lg',lg)}catch{}textos()};
+cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let m=null;lugar.forEach(p=>{const d=Math.hypot(p[0]-x,p[1]-y);if(d<p[2]&&(!m||d<m[0]))m=[d,p[3]]});if(m){sel=m[1];ficha();$('ficha').scrollIntoView({behavior:calmo?'auto':'smooth'})}};
+/* a edição mais nova já traz os números dentro da página: lê de lá, sem cópia */
+function extrai(h){const i=h.indexOf('window.MARE=')+12;if(i<12)throw Error('sem dados');let n=0,s=false,x=false;for(let k=i;k<h.length;k++){const c=h[k];if(s){if(x)x=false;else if(c==='\\')x=true;else if(c==='"')s=false}else if(c==='"')s=true;else if(c==='{')n++;else if(c==='}'&&--n===0)return JSON.parse(h.slice(i,k+1))}throw Error('dados cortados')}
+(async()=>{try{const I=await(await fetch('../edicoes/indice.json')).json();ed=Math.max(...I.map(e=>e.n));const r=await fetch(`../edicoes/${String(ed).padStart(3,'0')}/index.html`);if(!r.ok)throw Error(r.status);F=extrai(await r.text()).formato;const P=Object.fromEntries(F.lideres.map(l=>[l.id,l]));B=F.boias.map(i=>P[i]).filter(Boolean);NS=F.semanas.length;alvo=pos=calmo?NS-1:0;mede();textos();if(!calmo){toca=true;$('play').textContent=T[lg].pausa}requestAnimationFrame(anda);addEventListener('resize',()=>{mede();ficha()});document.fonts?.ready.then(ficha)}
+catch(e){console.error(e);$('sub').textContent=T[lg].erro;$('ler').textContent=T[lg].ler}})();
+}
+</script>
+</body>
+</html>
