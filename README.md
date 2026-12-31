@@ -1,3 +1,5 @@
+<img src="capa.svg" width="100%" alt="Newsletters de One Piece e Lorcana: o deck campeão dobrou em uma semana, de 6,2% para 12,2%.">
+
 # OPTCG Connections and Communications
 
 Newsletter semanal de One Piece Card Game, em português e inglês. Projeto de fãs, sem ligação com a Bandai.
